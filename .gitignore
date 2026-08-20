@@ -1,0 +1,23 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Bicep / Azure
+*.bicepparam.local.json
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
