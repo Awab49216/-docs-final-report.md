@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "namePrefix": {
+      "value": "sudbiz-dev"
+    },
+    "sqlAzureAdAdminObjectId": {
+      "value": "REPLACE-WITH-ENTRA-ID-OBJECT-ID"
+    },
+    "sqlAzureAdAdminLogin": {
+      "value": "REPLACE-WITH-ADMIN-UPN-OR-GROUP-NAME"
+    },
+    "apimPublisherEmail": {
+      "value": "REPLACE-WITH-TEAM-CONTACT-EMAIL"
+    },
+    "apimPublisherName": {
+      "value": "Sudani Business"
+    }
+  }
+}
