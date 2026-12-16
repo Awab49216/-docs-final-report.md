@@ -12,6 +12,7 @@ Jahiz generates, qualifies and prepares Sudani B2B customers who are ready to si
 |---|---|
 | Pilot (weeks 1–6) | **FTTW** in one agreed city/zone |
 | Phase 2 | FTTH, B2B mobile lines, Sudani Reach (scope to be confirmed by Sudani) |
+| Phase 2 (separate track) | **Cloud and datacenter**: cloud hosting, backup/DR, colocation, managed services (exact catalogue to be confirmed by Sudani) |
 
 ## 3. Definition of a Ready-to-Sign Pack (acceptance criteria)
 A pack is accepted when it contains all of the following, in Sudani's required format:
@@ -23,6 +24,14 @@ A pack is accepted when it contains all of the following, in Sudani's required f
 
 **Acceptance SLA:** Sudani accepts or rejects within **3 working days**, giving a written reason for any rejection. A pack not rejected in that time is deemed accepted. A pack rejected for reasons not in this list is not counted against Jahiz.
 
+## 3A. Cloud and datacenter: different outcome definition
+Large technical deals cannot be fully "ready to sign" from chat. For this track Jahiz delivers a **Qualified Opportunity**, accepted by Sudani when:
+1. A meeting (in person or video) was held with a decision-maker named in the pack.
+2. Need, workload type, rough scale, timeline and budget range are recorded.
+3. Current provider or on-premises setup and any compliance constraints (e.g. data must stay in Sudan) are noted.
+4. The customer agreed to a Sudani solution-architect follow-up.
+Jahiz handles research, outreach and meeting booking with AI, with a human solution architect (Jahiz or Sudani) joining technical calls.
+
 ## 4. Commission
 | Item | Proposal (placeholder, to negotiate) |
 |---|---|
@@ -33,6 +42,14 @@ A pack is accepted when it contains all of the following, in Sudani's required f
 | Upsell | Commission on a pack's later upgrades during the first [6] months: [x%] |
 | Payment terms | Within 30 days of invoice; monthly statement with a pack-by-pack ledger |
 | Currency | [USD / SDG at the CBOS or agreed rate on the invoice date]; add an FX-adjustment clause if paid in SDG |
+
+### 4A. Cloud and datacenter commission (placeholder)
+| Item | Proposal |
+|---|---|
+| Fee per accepted Qualified Opportunity | [USD 50–150], paid whether or not the deal is won |
+| Success commission | [3–7]% of first-year contract value, paid on first paid invoice |
+| Attribution window | 12 months (long sales cycles) |
+Reason: win rates are low and cycles long, so success-only pay would not cover qualification cost (see the Cloud-DC sheet in the model).
 
 ## 5. Attribution and exclusivity
 - A lead is attributed to Jahiz for **180 days** from first recorded WhatsApp contact or call.
